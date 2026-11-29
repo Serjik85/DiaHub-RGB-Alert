@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible application or USB RGB problem.
+title: '[Bug]: '
+body:
+  - type: markdown
+    attributes:
+      value: Do not post tokens, personal Nightscout URLs, patient readings or recovery files. Use TEST scenarios to report RGB issues.
+  - type: input
+    id: version
+    attributes:
+      label: Application version and installation method
+      placeholder: v0.1.0, Windows ZIP release
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version, keyboard model, firmware and connection
+      placeholder: Windows 11, Keychron K1 V6 ISO RGB, stock V1.1.1, USB
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include whether Per-key RGB and physical TEST output were enabled.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Include the redacted Event History result if relevant.
+    validations:
+      required: true

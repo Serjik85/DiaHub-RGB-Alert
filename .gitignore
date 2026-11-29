@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.env.*
+*.log
+config.local.json
+rgb_backup.json
+recovery*.json
+credentials.json
+build/
+dist/
+artifacts/
+*.spec

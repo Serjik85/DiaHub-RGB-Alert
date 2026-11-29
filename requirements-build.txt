@@ -1,0 +1,9 @@
+# Validated direct dependencies for Windows tests and release builds.
+PySide6==6.12.0
+hidapi==0.15.0
+requests==2.34.2
+keyring==25.7.0
+pytest==8.4.2
+ruff==0.17.6
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10

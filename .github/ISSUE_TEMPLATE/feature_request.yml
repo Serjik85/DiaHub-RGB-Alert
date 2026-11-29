@@ -1,0 +1,17 @@
+name: Feature or device support request
+description: Suggest an improvement or propose another keyboard adapter.
+title: '[Feature]: '
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior or hardware information
+      description: For device support, include model, USB VID/PID, firmware and public protocol documentation. Do not try unknown HID write commands.
+    validations:
+      required: true

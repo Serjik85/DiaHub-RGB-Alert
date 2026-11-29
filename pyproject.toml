@@ -19,7 +19,7 @@ Issues = "https://github.com/Serjik85/DiaHub-RGB-Alert/issues"
 Changelog = "https://github.com/Serjik85/DiaHub-RGB-Alert/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
-dev = ["pytest>=8,<9", "ruff>=0.9", "pyinstaller>=6"]
+dev = ["pytest>=8,<10", "ruff>=0.9", "pyinstaller>=6"]
 
 [project.gui-scripts]
 diahub-rgb = "diahub_rgb.app:main"
